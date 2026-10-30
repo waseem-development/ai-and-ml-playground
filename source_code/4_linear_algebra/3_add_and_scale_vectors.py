@@ -5,9 +5,7 @@ b = np.array([1, 3])
 
 
 print(a + b)       # [3 4]​
-
 print(2 * a)       # [4 2]​
-
 print(2*a + b)     # [5 5]​
 
 # subtraction works the same way​
